@@ -1,59 +1,68 @@
 # Hi, I'm Joana 👋
 
-I'm currently transitioning into engineering, with a strong interest in backend development, cybersecurity and understanding how systems work behind the scenes.
+I'm a customer operations and escalations specialist with a professional background in fintech, compliance and complex platform investigations.
 
-My professional background in fintech, operations, compliance and investigations has developed my analytical thinking, attention to detail and problem-solving skills. I'm now building my technical foundations through hands-on projects, self-directed learning and coding practice.
+I'm developing my technical expertise in IT operations, technical support, cybersecurity and automation through hands-on projects and continuous learning.
 
 ## 🚀 Projects
 
+### Windows Server & Active Directory Lab
+
+A virtualised IT infrastructure environment built using Windows Server 2025 and VirtualBox.
+
+- Active Directory Domain Services and DNS configuration
+- Static IP addressing and network troubleshooting
+- Event log analysis and system diagnostics
+- User administration and access permissions
+
+### Customer Enquiry Automation
+
+A workflow automation project built using Make, Google Forms, Google Sheets and Gmail.
+
+- Automated enquiry processing and personalised confirmations
+- Data mapping and duplicate prevention
+- Status tracking and error handling
+- End-to-end workflow testing
+
 ### 🔐 [Password Generator](https://github.com/joanakz/password-generator)
 
-A Python command-line tool that generates passwords using cryptographically secure random character selection.
+A Python command-line tool for generating secure random passwords.
 
-- Input validation and exception handling
 - Secure random generation using the `secrets` module
+- Input validation and exception handling
 - Manual testing of valid, invalid and boundary inputs
 
 ### 📂 [File Organizer](https://github.com/joanakz/file-organizer)
 
-A Python command-line tool that automatically organizes files into folders based on their extensions.
+A Python command-line tool that automatically organises files into folders based on their extensions.
 
 - File and directory handling
 - Folder path validation
 - Duplicate file protection
 - Basic automation and error prevention
 
-These projects have been developed and improved through hands-on practice and AI-assisted learning.
+These projects are developed through hands-on practice and AI-assisted learning.
 
 ## 🌱 Current Focus
 
-- Python fundamentals and problem-solving
-- Ruby fundamentals
-- SQL and relational database fundamentals
-- Git and GitHub workflows
-- Software testing and debugging
-- Backend engineering fundamentals
-- Cybersecurity and secure coding principles
-
-## 💼 Background
-
-I have 7+ years of experience in customer operations, compliance and problem-solving, including working in a regulated fintech environment.
-
-My experience includes handling complex cases, investigating issues and working within structured systems. These skills complement my growing interest in technical troubleshooting, engineering and security.
+- CompTIA A+ certification preparation
+- Windows Server and Active Directory
+- IT infrastructure and network troubleshooting
+- REST APIs, HTTP and JSON fundamentals
+- Workflow automation and application integrations
+- Python, SQL and PowerShell fundamentals
+- Cybersecurity and security monitoring
 
 ## 🎓 Education & Technical Learning
 
-- Google Cybersecurity Professional Certificate
-- Hands-on cybersecurity learning through TryHackMe
-- Self-directed learning in Python, Ruby, SQL and Git
-
-## 🎯 Goal
-
-To build a career in engineering, develop a strong foundation in backend development and deepen my understanding of reliable and secure systems.
+- Google Cybersecurity Professional Certificate — Completed
+- CompTIA A+ — In progress
+- Level 3 Cyber Security Principles
+- TryHackMe — Pre Security, Cyber Security 101 and SOC Analyst Level 1
 
 ## 🌍 Languages
 
-- English (fluent)
-- Lithuanian (fluent)
-- Russian (fluent)
-- Polish (fluent)
+- English — Fluent
+- Lithuanian — Fluent
+- Russian — Fluent
+- Polish — Fluent
